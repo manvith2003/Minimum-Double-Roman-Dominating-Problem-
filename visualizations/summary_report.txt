@@ -1,0 +1,34 @@
+======================================================================
+MDRDP BENCHMARK SUMMARY REPORT
+======================================================================
+
+Total Graphs Tested: 68
+
+
+APPROX-MDRDP-OPTIMIZED
+----------------------
+  Average Weight: 14.76
+  Average Time: 0.1550 ms
+  Average Approximation Ratio: 0.717
+  Max Approximation Ratio: 1.100
+
+APPROX-MDRDP-BASIC
+------------------
+  Average Weight: 14.96
+  Average Time: 0.1226 ms
+  Average Approximation Ratio: 0.731
+  Max Approximation Ratio: 1.200
+
+EXACT-BACKTRACK
+---------------
+  Average Weight: 9.79
+  Average Time: 147.3646 ms
+  Average Approximation Ratio: 1.000
+  Max Approximation Ratio: 1.000
+
+GREEDY-MDRDP
+------------
+  Average Weight: 22.72
+  Average Time: 0.2926 ms
+  Average Approximation Ratio: 1.073
+  Max Approximation Ratio: 2.182

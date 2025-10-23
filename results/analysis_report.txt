@@ -1,0 +1,181 @@
+======================================================================
+MDRDP DETAILED ANALYSIS REPORT
+======================================================================
+Generated: 2025-10-22 17:23:13
+Total Graphs: 68
+
+
+======================================================================
+ALGORITHM COMPARISON
+======================================================================
+
+
+EXACT-BACKTRACK
+---------------
+  Graphs Solved: 14/68
+  Valid Solutions: 14/14
+  Weight Statistics:
+    Mean: 9.79
+    Median: 10.00
+    Std Dev: 4.63
+    Min: 3
+    Max: 20
+  Time Statistics (ms):
+    Mean: 147.3646
+    Median: 14.2901
+    Std Dev: 359.0741
+    Min: 0.0241
+    Max: 1397.4640
+  Approximation Ratio Statistics:
+    Mean: 1.000
+    Median: 1.000
+    Max: 1.000
+    Min: 1.000
+
+GREEDY-MDRDP
+------------
+  Graphs Solved: 68/68
+  Valid Solutions: 67/68
+  Weight Statistics:
+    Mean: 22.72
+    Median: 15.50
+    Std Dev: 23.22
+    Min: 3
+    Max: 144
+  Time Statistics (ms):
+    Mean: 0.2926
+    Median: 0.1785
+    Std Dev: 0.3467
+    Min: 0.0193
+    Max: 2.0680
+  Approximation Ratio Statistics:
+    Mean: 1.073
+    Median: 1.000
+    Max: 2.182
+    Min: 0.300
+
+APPROX-MDRDP-BASIC
+------------------
+  Graphs Solved: 68/68
+  Valid Solutions: 68/68
+  Weight Statistics:
+    Mean: 14.96
+    Median: 13.50
+    Std Dev: 10.56
+    Min: 3
+    Max: 51
+  Time Statistics (ms):
+    Mean: 0.1226
+    Median: 0.0980
+    Std Dev: 0.0974
+    Min: 0.0119
+    Max: 0.4032
+  Approximation Ratio Statistics:
+    Mean: 0.731
+    Median: 0.950
+    Max: 1.200
+    Min: 0.150
+
+APPROX-MDRDP-OPTIMIZED
+----------------------
+  Graphs Solved: 68/68
+  Valid Solutions: 68/68
+  Weight Statistics:
+    Mean: 14.76
+    Median: 13.00
+    Std Dev: 10.44
+    Min: 3
+    Max: 51
+  Time Statistics (ms):
+    Mean: 0.1550
+    Median: 0.1049
+    Std Dev: 0.1416
+    Min: 0.0110
+    Max: 0.5310
+  Approximation Ratio Statistics:
+    Mean: 0.717
+    Median: 0.900
+    Max: 1.100
+    Min: 0.150
+
+
+======================================================================
+ANALYSIS BY GRAPH TYPE
+======================================================================
+
+
+COMPLETE Graphs (4 instances)
+----------------------------
+  Average Size: 12.5 nodes, 87.5 edges
+  Best Algorithm: EXACT-BACKTRACK (avg weight: 3.00)
+
+PATH Graphs (4 instances)
+------------------------
+  Average Size: 27.5 nodes, 26.5 edges
+  Best Algorithm: EXACT-BACKTRACK (avg weight: 11.00)
+
+CYCLE Graphs (5 instances)
+-------------------------
+  Average Size: 16.2 nodes, 16.2 edges
+  Best Algorithm: EXACT-BACKTRACK (avg weight: 9.00)
+
+GRID Graphs (5 instances)
+------------------------
+  Average Size: 27.0 nodes, 44.0 edges
+  Best Algorithm: EXACT-BACKTRACK (avg weight: 9.00)
+
+RANDOM Graphs (12 instances)
+--------------------------
+  Average Size: 25.0 nodes, 119.5 edges
+  Best Algorithm: EXACT-BACKTRACK (avg weight: 10.00)
+
+SCALEFREE Graphs (12 instances)
+-----------------------------
+  Average Size: 35.0 nodes, 95.3 edges
+  Best Algorithm: APPROX-MDRDP-OPTIMIZED (avg weight: 18.25)
+
+SMALLWORLD Graphs (6 instances)
+------------------------------
+  Average Size: 30.0 nodes, 75.0 edges
+  Best Algorithm: APPROX-MDRDP-OPTIMIZED (avg weight: 19.17)
+
+TREE Graphs (4 instances)
+------------------------
+  Average Size: 18.8 nodes, 17.8 edges
+  Best Algorithm: APPROX-MDRDP-BASIC (avg weight: 3.00)
+
+STAR Graphs (4 instances)
+------------------------
+  Average Size: 13.5 nodes, 12.5 edges
+  Best Algorithm: APPROX-MDRDP-BASIC (avg weight: 3.00)
+
+WHEEL Graphs (4 instances)
+-------------------------
+  Average Size: 12.5 nodes, 23.0 edges
+  Best Algorithm: APPROX-MDRDP-BASIC (avg weight: 3.00)
+
+BOUNDED5 Graphs (4 instances)
+----------------------------
+  Average Size: 35.0 nodes, 83.2 edges
+  Best Algorithm: APPROX-MDRDP-OPTIMIZED (avg weight: 24.50)
+
+PLANAR Graphs (4 instances)
+--------------------------
+  Average Size: 22.5 nodes, 42.0 edges
+  Best Algorithm: APPROX-MDRDP-BASIC (avg weight: 13.50)
+
+
+======================================================================
+KEY FINDINGS
+======================================================================
+
+1. Graphs with significant improvement (>5%) using optimized algorithm:
+   - random_G10_p30: 11.1% improvement
+   - random_G20_p50: 11.1% improvement
+   - random_G10_p20: 8.3% improvement
+   - random_G20_p30: 6.7% improvement
+   - scalefree_BA50_m2: 6.1% improvement
+   - random_G20_p20: 5.6% improvement
+
+2. Total graphs tested: 68
+3. Graphs with exact solution: 14
